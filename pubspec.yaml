@@ -1,0 +1,75 @@
+name: codelab
+version: 1.0.0+1
+publish_to: none
+description: A new Flutter project.
+environment: 
+  sdk: ^3.5.3
+
+dependencies: 
+  get: 4.6.6
+  flutter: 
+    sdk: flutter
+
+
+  google_fonts: ^6.2.1
+  ionicons: ^0.2.2
+  carousel_slider: ^5.0.0
+  flutter_carousel_slider_plus: ^0.0.1
+  flutter_snake_navigationbar: ^0.6.1
+  awesome_bottom_bar: ^1.2.4
+  floating_navbar: ^2.0.2
+  # flutter_image_compress: ^2.3.0
+  image_picker: ^1.0.8
+  image_cropper : ^1.3.1
+  dotted_border: ^2.0.0
+  cupertino_icons: ^1.0.8
+  webview_flutter: ^4.10.0
+  http: ^1.2.2
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  shared_preferences: ^2.2.0
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.4
+  intl: ^0.18.0
+  marquee: ^2.3.0
+  firebase_app_check: ^0.3.1+7 
+  firebase_messaging: ^15.1.3
+  flutter_local_notifications: ^15.1.0
+  firebase_analytics: ^11.3.3
+  firebase_in_app_messaging: ^0.8.0+8
+  speech_to_text: ^7.0.0
+  avatar_glow: ^3.0.1
+  youtube_player_flutter: ^9.1.1
+  geolocator: ^11.1.0
+  geocoding: ^3.0.0
+  permission_handler: ^11.3.1
+  google_maps_flutter: ^2.6.1
+  url_launcher: ^6.1.5
+  connectivity_plus: ^6.1.0
+  get_storage: ^2.1.1
+  path_provider: ^2.1.2
+  json_annotation: ^4.7.0
+  # flutter_launcher_icons: ^0.14.2
+
+dev_dependencies: 
+  flutter_lints: ^2.0.0
+  flutter_test: 
+    sdk: flutter
+  flutter_launcher_icons: "^0.14.2"
+
+flutter_launcher_icons:
+  android: "@mipmap/ic_launcher"
+  image_path: "assets/ic_launcher.png"
+  min_sdk_android: 23
+
+flutter: 
+  uses-material-design: true
+
+  
+  assets:
+  - assets/reno.jpg
+  - assets/dummycover.jpg
+  - assets/logo.png
+  - assets/Novelix (1).png
+  - assets/ic_launcher.png
+
